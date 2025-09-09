@@ -1,0 +1,5 @@
+the ui is working
+we wanted to make the login and register page to have animated space background works well
+
+# FIX THIS
+in community we are not able to post images, and even in edit profile we cant save profile with the image
